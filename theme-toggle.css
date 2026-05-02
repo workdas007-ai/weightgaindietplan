@@ -1,0 +1,76 @@
+/* Theme Toggle Button */
+.header {
+    position: relative;
+}
+
+.theme-toggle {
+    position: absolute;
+    top: var(--spacing-lg);
+    right: var(--spacing-lg);
+    background: #2D1B69;
+    border: 2px solid #A97FFF;
+    border-radius: var(--radius);
+    padding: 0.625rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    z-index: 10;
+    box-shadow: 0 0 10px rgba(169, 127, 255, 0.35);
+}
+
+.theme-toggle:hover {
+    background: #3A2280;
+    border-color: #C8AAFF;
+    box-shadow: 0 0 20px rgba(169, 127, 255, 0.6);
+    transform: scale(1.05);
+}
+
+.theme-toggle:active {
+    transform: scale(0.95);
+}
+
+.theme-toggle svg {
+    transition: all 0.3s ease;
+}
+
+.sun-icon {
+    display: block;
+    color: var(--primary-color);
+}
+
+.moon-icon {
+    display: none;
+    color: var(--primary-color);
+}
+
+[data-theme="dark"] .sun-icon {
+    display: none;
+}
+
+[data-theme="dark"] .moon-icon {
+    display: block;
+}
+
+/* Responsive header layout */
+@media (max-width: 640px) {
+    .theme-toggle {
+        top: 0.875rem;
+        right: 0.875rem;
+        width: 40px;
+        height: 40px;
+    }
+}
+
+@media (max-width: 360px) {
+    .theme-toggle {
+        top: 0.625rem;
+        right: 0.625rem;
+        width: 36px;
+        height: 36px;
+        padding: 0.5rem;
+    }
+}

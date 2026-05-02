@@ -1,0 +1,17 @@
+/* Dark Mode Variables — deeper violet variant */
+[data-theme="dark"] {
+  --primary-color: #B88FFF;
+  --primary-dark: #8A5FE8;
+  --primary-light: #D4BAFF;
+  --text-primary: #F5F0FF;
+  --text-secondary: #C4AEFF;
+  --text-muted: #9B7DD4;
+  --bg-primary: #1A0D40;
+  --bg-secondary: #100830;
+  --border-color: #3A2270;
+  --border-light: #2A1858;
+  --success-color: #C89FFF;
+  --shadow: 0 1px 3px rgba(120, 60, 220, 0.18);
+  --shadow-md: 0 4px 16px rgba(120, 60, 220, 0.3);
+  --shadow-lg: 0 10px 30px rgba(120, 60, 220, 0.4);
+}
